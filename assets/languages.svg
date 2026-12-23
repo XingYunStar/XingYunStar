@@ -23,8 +23,8 @@
 
     <rect x="32" y="70" width="816" height="14" rx="7" fill="#161b22"/>
     <g clip-path="url(#barclip)">
-      <rect x="32" y="70" width="695.8" height="14" fill="#3178c6"><animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.55s" fill="freeze"/></rect>
-      <rect x="727.8" y="70" width="56.9" height="14" fill="#f1e05a"><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.55s" fill="freeze"/></rect>
+      <rect x="32" y="70" width="695.7" height="14" fill="#3178c6"><animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="0.55s" fill="freeze"/></rect>
+      <rect x="727.7" y="70" width="56.9" height="14" fill="#f1e05a"><animate attributeName="opacity" from="0" to="1" begin="0.3s" dur="0.55s" fill="freeze"/></rect>
       <rect x="784.7" y="70" width="39" height="14" fill="#4b8bbe"><animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="0.55s" fill="freeze"/></rect>
       <rect x="823.7" y="70" width="13.2" height="14" fill="#e34c26"><animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="0.55s" fill="freeze"/></rect>
       <rect x="836.9" y="70" width="9.2" height="14" fill="#8b5cf6"><animate attributeName="opacity" from="0" to="1" begin="0.6s" dur="0.55s" fill="freeze"/></rect>
